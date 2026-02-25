@@ -1,0 +1,19 @@
+{
+  "name": "weylandts-pre-prod-2026",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "perf": "playwright test tests/Performance/ --project=chromium",
+    "perf:analyze": "node utils/analyzePerf.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.0",
+    "dotenv": "^17.3.1"
+  }
+}
